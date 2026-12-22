@@ -40,6 +40,9 @@ jobs:
           test -f transientspirit/build.gradle
           test -f transientspirit/src/main/resources/transientspirit.mixins.json
 
+      - name: Apply spectator-style ghost protections
+        run: python .github/scripts/apply_spirit_changes.py
+
       - name: Generate Gradle wrapper if absent
         working-directory: transientspirit
         shell: bash
